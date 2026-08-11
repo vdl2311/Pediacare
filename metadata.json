@@ -1,0 +1,6 @@
+{
+  "name": "Portal do Paciente Pediátrico",
+  "description": "Portal online seguro e prático para pacientes pediátricos e seus responsáveis acessarem prontuários, prescrições, orientações por faixa etária e canal de sugestões.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
